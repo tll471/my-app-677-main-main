@@ -1,0 +1,35 @@
+/* .☀
+{
+
+}
+.🌑
+{
+    background-color: rgb(53, 53, 53);
+    color: rgb(255, 255, 255);
+}
+body.Dark
+{
+    background-color: black;
+    color: white;
+}
+button
+{
+    width: 35px;
+    height: 35px;
+}
+.picture_ronaldo
+{
+    width: 100px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.sigma
+{
+    margin-left: 20px;
+    width: 500px;
+    display: flex;
+    flex-direction: row;
+}
+.sigma p{
+    padding: 10px;
+} */

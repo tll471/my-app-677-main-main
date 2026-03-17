@@ -1,0 +1,58 @@
+.Card {
+    background-color: white;
+    box-shadow: 3px 3px 5px 0px rgba(0,0,0,0.75);
+    width: 300px;
+    height: 370px;
+}
+.cards_place
+{
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.Favorite_em
+{
+    display: flex;
+    right: 0px;
+    justify-content: right;
+    margin-right: 20px;
+    font-size: 18px;
+}
+.pictures
+{
+    width: 95%;
+    display: flex;
+    justify-self: center;
+    height: 200px;
+}
+.main_text
+{
+    text-align: justify;
+    margin: 5px;
+}
+.stars
+{
+    margin: 0 auto;
+    margin-left: 5px;
+}
+.main_div
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 5px;
+    height: 10px;
+    
+}
+.price2, .buy_it
+{
+    font-size: 20px;
+    margin: 0px;
+}
+.count
+{
+    font-size: 25px;
+    color: firebrick;
+}
