@@ -38,18 +38,10 @@ function Card_Best1(props)
 export function Card_Best()
 {
   const [count, setCount] = React.useState(0);
-  function func2()
-    {
-      if(count == 0)
-      {
-        
-      }
-    }
+  
   return(
     <main>
       <p className="count"> Favorites count: {count}</p>
-      <button onClick={func2}>click</button>
-      
 
         <div className="cards_place">
           <Card_Best1 picture='./first.webp' text='Телевізор Ergo QLED 43" 43JUQ7500' stars='⭐⭐⭐⭐' price='9900₴' count={count} setCount={setCount}></Card_Best1>
